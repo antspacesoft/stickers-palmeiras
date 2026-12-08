@@ -3,6 +3,12 @@
    "ios_app_store_link":"",
    "sticker_packs":[
       {
+         "identifier":"8diciembre",
+         "name":"Natal",
+         "animated_sticker_pack":false,
+         "stickers":"15"
+      },
+      {
          "identifier":"copabrasil2026w3",
          "name":"Campeão Copa Brasil 2026 (3)",
          "animated_sticker_pack":false,
